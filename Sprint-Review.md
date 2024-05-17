@@ -29,6 +29,6 @@ Wij hebben een Lessons page die alleen nog moet worden aangevuld. De like en unl
 
 Rukiya: De samenwerking gaat goed
 
-Jelte:
+Jelte: Project board gaat goed. Alles wordt goed gedocumenteerd alleen nog matige documentatie over wie wat elke dag heeft gedaan. Dat mis ik nog.
 
 Latoya: De project board wordt goed en actief gebruikt. Actiever de daily stand up invullen. Kijken naar de taak verdeling.
