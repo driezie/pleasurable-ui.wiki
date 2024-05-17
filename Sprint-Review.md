@@ -25,7 +25,7 @@ Wij hebben een Lessons page die alleen nog moet worden aangevuld. De like en unl
 
 **Hoe gaat de samenwerking? Wat gaat goed? Wat kan beter?**
 
-Rukiya:
+Rukiya: 
 
 Jelte:
 
