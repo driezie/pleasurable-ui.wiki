@@ -14,6 +14,8 @@ Voor de oplevering willen wij het volgende kunnen laten zien:
 
 **Hoe ver zijn jullie?**
 
+Wij hebben een Lessons page die alleen nog moet worden aangevuld. De like en unlike werkt maar deze moet nog enhanced worden. We moeten ook kijken naar wiens versie we gaan gebruiken
+
 **Wat moet nog gedaan worden?**
 - [ ] Een details page vanuit de lessons page die verwijst naar individuele playlists
 - [ ] Lessons page uitbreiden met stories section
@@ -24,5 +26,7 @@ Voor de oplevering willen wij het volgende kunnen laten zien:
 **Hoe gaat de samenwerking? Wat gaat goed? Wat kan beter?**
 
 Rukiya:
+
 Jelte:
+
 Latoya: Actiever de daily stand up invullen. Kijken naar de taak verdeling.
