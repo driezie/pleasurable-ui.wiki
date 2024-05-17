@@ -6,6 +6,18 @@ Bepaal welke pagina's jullie gaan ontwerpen en bouwen, welke url's daarbij horen
 
 **Wireframe, Wireflow & Breakdown**
 
+*Ontwerp designs*
+Dit zijn 2 verschillende layout designs van de lessons pagina. 
+![image](https://github.com/driezie/pleasurable-ui/assets/114156045/ce249955-d193-4263-ad1f-49c1214a8a3f)
+![image](https://github.com/driezie/pleasurable-ui/assets/114156045/58af0c55-d814-4780-a5b0-75312e7700eb)
+
+Voor de desktop versie kunnen de stories anders worden weergegeven, dit is een optie. 
+![image](https://github.com/driezie/pleasurable-ui/assets/114156045/a0dff6fb-1129-438f-9881-fc54ad783611)
+
+De home pagina is nog erg leeg dit design moet nog worden verbeterd 
+![image](https://github.com/driezie/pleasurable-ui/assets/114156045/a7d3964d-10b0-4e37-9dda-88f8981928be)
+
+
 
 **Code afspraken**
 
