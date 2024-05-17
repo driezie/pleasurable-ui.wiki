@@ -22,3 +22,7 @@ Voor de oplevering willen wij het volgende kunnen laten zien:
 - [ ] Een add playlist section waar je een nieuwe playlist kan aanmaken
 
 **Hoe gaat de samenwerking? Wat gaat goed? Wat kan beter?**
+
+Rukiya:
+Jelte:
+Latoya: Actiever de daily stand up invullen. Kijken naar de taak verdeling.
