@@ -8,7 +8,8 @@ Bepaal welke pagina's jullie gaan ontwerpen en bouwen, welke url's daarbij horen
 
 *Ontwerp designs*
 Dit zijn 2 verschillende layout designs van de lessons pagina. 
-![image](/114156045/44dca0a8-dc4d-4acb-b4d9-47f8316ee128)
+
+![Schermafbeelding 2024-05-17 121414](https://github.com/driezie/pleasurable-ui/assets/114156045/c83f7138-4179-4f43-95f0-d9e4c20945fc)
 
 Voor de desktop versie kunnen de stories anders worden weergegeven, dit is een optie. 
 ![image](https://github.com/driezie/pleasurable-ui/assets/114156045/a0dff6fb-1129-438f-9881-fc54ad783611)
