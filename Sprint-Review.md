@@ -19,8 +19,8 @@ Wij hebben een Lessons page die alleen nog moet worden aangevuld. De like en unl
 **Wat moet nog gedaan worden?**
 - [ ] Een details page vanuit de lessons page die verwijst naar individuele playlists
 - [ ] Lessons page uitbreiden met stories section
-- [ ] Een overview page van de stories 
-     - [ ] Een zoek functie op de overview page van de stories 
+- [ ] Een overview page van de stories -- Latoya
+     - [ ] Een zoek functie op de overview page van de stories  (werkend server en client side)
 - [ ] Client side enhancement (zorgen dat de like ook werkt zonder page reload)
 - [ ] Een mobile en desktop versie van de homepage maken
 - [ ] Een add playlist section waar je een nieuwe playlist kan aanmaken
