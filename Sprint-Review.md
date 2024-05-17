@@ -20,6 +20,7 @@ Wij hebben een Lessons page die alleen nog moet worden aangevuld. De like en unl
 - [ ] Een details page vanuit de lessons page die verwijst naar individuele playlists
 - [ ] Lessons page uitbreiden met stories section
 - [ ] Een overview page van de stories
+- [ ] Client side enhancement
 - [ ] Een mobile en desktop versie van de homepage maken
 - [ ] Een add playlist section waar je een nieuwe playlist kan aanmaken
 
