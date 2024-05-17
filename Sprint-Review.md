@@ -6,7 +6,6 @@
 
 Voor de oplevering willen wij het volgende kunnen laten zien:
 - [ ] Werkende Lessons page
-- [ ] Maak nieuwe playlist page/section
 - [ ] Homepage mobile/desktop
 - [ ] Werkende playlist page 
 - [ ] Werkende like-unlike button
