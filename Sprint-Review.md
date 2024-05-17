@@ -1,4 +1,4 @@
-## Iteration Week 1 
+## Iteratie Week 1 
 
 ### Review Samenwerken
 
@@ -15,5 +15,10 @@ Voor de oplevering willen wij het volgende kunnen laten zien:
 **Hoe ver zijn jullie?**
 
 **Wat moet nog gedaan worden?**
+- [ ] Een details page vanuit de lessons page die verwijst naar individuele playlists
+- [ ] Lessons page uitbreiden met stories section
+- [ ] Een overview page van de stories
+- [ ] Een mobile en desktop versie van de homepage maken
+- [ ] Een add playlist section waar je een nieuwe playlist kan aanmaken
 
 **Hoe gaat de samenwerking? Wat gaat goed? Wat kan beter?**
