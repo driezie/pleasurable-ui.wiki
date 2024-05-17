@@ -1,0 +1,11 @@
+# 1e iteratie 
+
+**Sitemap & UML Diagram**
+
+Bepaal welke pagina's jullie gaan ontwerpen en bouwen, welke url's daarbij horen en de data die erbij hoort. Doe dit met het hele team zodat iedereen op de hoogte is en jullie ideeën kunnen uitwisselen:
+
+**Wireframe, Wireflow & Breakdown**
+
+
+**Code afspraken**
+
