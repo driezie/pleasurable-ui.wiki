@@ -1,10 +1,27 @@
-# Website jelte
-Voor deze sprint heb ik verder gewerkt aan de core functionaliteit van de like knop. Zoals serverside als client side wil ik dit laten werken zodat de functionaliteit blijft werken. Als je op een hart knop drukt, zullen andere hart knoppen weg gaan zodat je niet dubbel op een andere knop kan drukken. Dit zorgt er ook voor dat je niet vaker dan 1 keer op de knop kan drukken. Ook heb ik een klein animatie aan de hart knopje toegevoegd zodat je ziet dat er feedback van de knop komt en weet dat je er op hebt geklikt. Van feedback van berrat heb ik toch de like lijst altijd zienbaar gemaakt wat eerst niet zo was. Nu kan je door de knop die er staat een random playlist toevoegen die je wilt oefenen. Als er een playlist wordt gefavoreerd komt deze playlist in de "Liked Playlists" te staan. En krijgt de playlist een rode hartje en geen leeg hartje. Ik heb er goed voor gezorgd dat de layout een stuk beter is. Deze zag er heel ingezoomed uit en had een veelstegrote tekst grote. Ook heb ik de ruimte tussen alles wat kleiner gemaakt zodat er nu meer ruimte voor de playlists zijn.
+# Projectdocumentatie: Core Functionaliteit van de Like Knop en UI-Verbeteringen
 
-Er zijn verschillende playlists waarin de klant kan kijken. Deze zijn: "Recommend Playlists", "Populair Playlists", "Liked Playlists" en "Most Stories Playlists"
+## Overzicht
+In deze sprint lag de nadruk op het verbeteren en het "pleassure" maken van de kernfunctionaliteit van de like-knop voor zowel server-side als client-side programming. Door alle feedback die ik heb gekregen op mijn pull-request op github heb ik genoeg aanpassingen kunnen maken. Als je nog 1 keer dit wilt bekijken kan je hier alle issues bekijken.
 
-Ik heb er voor gezorgt dat alles goed accesible is voor elke device en dat de performance heel goed is op de pagina. Dit betekent dat ik verschillende fotos kan laten zien. Hoe beter de pc hoe hoger de resolutie van de foto zonder dat het heel slecht wordt en hoe sneller de pagina hierdoor kan laden.
+Ik heb zo goed mogelijk mijn ontwerp die ik eerst had geprobeerd na te maken. Dit is aardig goed gelukt. Voor de stories heb ik niet gedaan omdat dit door mijn medestudenten wordt gemaakt en ik hier niet mijn focus op hoef te leggen. Ik heb wel voor het ontwerp laten zien waar ongeveer de stories komen zodat het ontwerp niet er anders uit ziet dan ik wil. 
 
-Ik heb er voor gezorgd dat alle functies die ik gebruik gemaakt zijn met compontenten. Deze hergebruik ik zoals de playlist, playlist kaart en de functies die ik gebruik om code te checken, op te halen en te versturen naar de database.
+# Like Knop Functionaliteit
+De functionaliteit van de like-knop is verbeterd om ervoor te zorgen dat gebruikers slechts één playlist tegelijk kunnen liken. Wanneer een hartje wordt aangeklikt, worden andere hartjes gedeactiveerd, waardoor wordt voorkomen dat een gebruiker meerdere playlists tegelijk kan liken. Bovendien is er een kleine animatie toegevoegd aan de hartknop die direct feedback geeft wanneer een gebruiker erop klikt, waardoor duidelijk wordt dat de actie succesvol was. Op basis van feedback van Berrat is de like-lijst nu altijd zichtbaar gemaakt, waardoor je nu een leege lijst hebt maar wel een knop hebt waarin je altijd een random playlist kan toevoegen aan je like-lijst.
 
-Door alle functies en features bij elkaar te stoppen krijg je een heel goed ontwerp en functionaliteit waarin de gebruiker goed kan navigeren. 
+# Beheer van Playlists
+Gebruikers kunnen nu een willekeurige playlist aan hun favorieten toevoegen via de like-knop. Wanneer een playlist wordt gefavoriseerd, verplaatst deze naar de sectie "Liked Playlists" en verandert het hartpictogram van leeg naar gevuld rood. Playlists zijn gecategoriseerd in de volgende secties:
+
+- Aanbevolen Playlists
+- Populaire Playlists
+- Most Stories Playlist
+- All Playlists
+
+Door dit op deze manier te maken kan je goed zien wat er tijdelijk populair is en waar de meeste stories in zitten in elke playlist zodat je niet helemaal hoeft te zoeken.
+
+## Performance Update
+Door de feedback die ik had gekregen die ik kon toevoegen op fotos maar ook svg images heb ik hierdoor mijn website sneller kunnen inladen. Dit verhoogt de performance van de website.
+
+
+
+
+
