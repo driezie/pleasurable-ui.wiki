@@ -1,4 +1,4 @@
-# Projectdocumentatie: Core Functionaliteit van de Like Knop en UI-Verbeteringen
+# Projectdocumentatie: Core Functionaliteit van de Like Knop en UI-Verbeteringen Jelte
 
 ## Overzicht
 In deze sprint lag de nadruk op het verbeteren en het "pleassure" maken van de kernfunctionaliteit van de like-knop voor zowel server-side als client-side programming. Door alle feedback die ik heb gekregen op mijn pull-request op github heb ik genoeg aanpassingen kunnen maken. Als je nog 1 keer dit wilt bekijken kan je hier alle issues bekijken.
