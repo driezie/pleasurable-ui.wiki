@@ -1,1 +1,10 @@
-Welcome to the pleasurable-ui wiki!
+# Website jelte
+Voor deze sprint heb ik verder gewerkt aan de core functionaliteit van de like knop. Zoals serverside als client side wil ik dit laten werken zodat de functionaliteit blijft werken. Als je op een hart knop drukt, zullen andere hart knoppen weg gaan zodat je niet dubbel op een andere knop kan drukken. Dit zorgt er ook voor dat je niet vaker dan 1 keer op de knop kan drukken. Ook heb ik een klein animatie aan de hart knopje toegevoegd zodat je ziet dat er feedback van de knop komt en weet dat je er op hebt geklikt. Van feedback van berrat heb ik toch de like lijst altijd zienbaar gemaakt wat eerst niet zo was. Nu kan je door de knop die er staat een random playlist toevoegen die je wilt oefenen. Als er een playlist wordt gefavoreerd komt deze playlist in de "Liked Playlists" te staan. En krijgt de playlist een rode hartje en geen leeg hartje. Ik heb er goed voor gezorgd dat de layout een stuk beter is. Deze zag er heel ingezoomed uit en had een veelstegrote tekst grote. Ook heb ik de ruimte tussen alles wat kleiner gemaakt zodat er nu meer ruimte voor de playlists zijn.
+
+Er zijn verschillende playlists waarin de klant kan kijken. Deze zijn: "Recommend Playlists", "Populair Playlists", "Liked Playlists" en "Most Stories Playlists"
+
+Ik heb er voor gezorgt dat alles goed accesible is voor elke device en dat de performance heel goed is op de pagina. Dit betekent dat ik verschillende fotos kan laten zien. Hoe beter de pc hoe hoger de resolutie van de foto zonder dat het heel slecht wordt en hoe sneller de pagina hierdoor kan laden.
+
+Ik heb er voor gezorgd dat alle functies die ik gebruik gemaakt zijn met compontenten. Deze hergebruik ik zoals de playlist, playlist kaart en de functies die ik gebruik om code te checken, op te halen en te versturen naar de database.
+
+Door alle functies en features bij elkaar te stoppen krijg je een heel goed ontwerp en functionaliteit waarin de gebruiker goed kan navigeren. 
